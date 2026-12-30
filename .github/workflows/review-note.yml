@@ -1,0 +1,14 @@
+name: Review Note
+on:
+  pull_request_review:
+    types: [submitted]
+jobs:
+  note:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          printf '{ "pr_number": ${{ github.event.pull_request.number }} }' >> context.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: context.json
+          path: ./
