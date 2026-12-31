@@ -1,9 +1,13 @@
 name: Release Test
 on:
-  workflow_dispatch:
+  pull_request:
 permissions: {}
 jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "manual run"
+      - run: echo "text from the fork" > dist.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist.txt

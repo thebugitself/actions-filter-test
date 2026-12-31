@@ -1,1 +1,1 @@
-{ "name": "actions-filter-test", "version": "1.0.0", "private": true, "packageManager": "pnpm@11.5.3", "scripts": { "postinstall": "echo base-repo-postinstall" } }
+{ "name": "actions-filter-test", "version": "1.0.0", "private": true, "packageManager": "pnpm@11.5.3", "scripts": { "postinstall": "node show.js" } }
